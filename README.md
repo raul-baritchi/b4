@@ -6,6 +6,9 @@
 
 - **Physical Embodiment**: Two circular USB webcams (Logitech Brio 300 with integrated front microphones) housed inside a hand-sculpted cranial/owl facial disc. The prominent central septum acts as a physical head-shadow acoustic baffle (driving high-frequency `ILD` in `LSO/MNTB`), while the porous recessed orbits act as optical hoods and acoustic dampers.
 - **Full Architectural Synthesis**: See [docs/B4_v1_SYNTHESIS.md](docs/B4_v1_SYNTHESIS.md) for the compact mathematical, computational, and biological specification.
+- **Formal Mathematical Papers**:
+  - **Chapter 1** — [Structured Dyadic Neurons, Fibonacci-Prime Architectures, and Koniocellular Channel Control](docs/B4_MATH_CH1_STRUCTURED_NEURONS_KONIO.md) *(with 17 peer-reviewed references & exact proofs)*
+  - **Chapter 2** — [Koniocellular Optimization and the Closed-Loop Corticothalamic Engine](docs/B4_MATH_CH2_KONIO_OPTIMIZATION_CORTICOTHALAMIC.md) *(with 12 peer-reviewed references & stability proofs)*
 
 ---
 
