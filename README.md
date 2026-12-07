@@ -43,6 +43,21 @@ To keep the architecture transparent and verifiable from first principles, this 
 
 ---
 
+## Symbiotic `B4 <-> Ollama` Zero-Backprop MicroRouter (`tools/b4_microrouter.py`)
+
+B4 can act as a **`1000 Hz` embodied System-I sensory probe & zero-backprop MoE router** coupled asynchronously to small local or LAN **Ollama** experts (e.g., `qwen2.5:0.5b` + `qwen2.5:1.5b`), with **zero backpropagation on the router** and zero external Python dependencies:
+
+- **3-Factor Hebbian Integer Routing (`W[state][expert]` in Q8):** Routes between `E0 (B4_AUTONOMOUS)`, `E1 (FAST_REFLEX)`, and `E2 (DELIBERATIVE)` using B4's own intrinsic `delta_VTA` (System II conflict resolution, learning-progress bursts, Shannon entropy criticality `[35%..65%]`, and overload relief). As B4 internalizes patterns into its own synapses/engrams, `E0` naturally outcompetes external LLM calls.
+- **Bilateral Embodied Grounding:** B4 physically learns from Ollama's top-down actions (synaptic LTP & intrinsic `theta[i]` engrams), while Ollama adapts to B4's real environment via a rolling 5-episode memory of recent physical `State -> Action -> dVTA` outcomes injected in-context.
+
+```bash
+# Quick test with any local or LAN Ollama server (zero webcam required via --sim):
+python tools/b4_microrouter.py --host 127.0.0.1:11434 --probe --pull
+python tools/b4_microrouter.py --host 127.0.0.1:11434 --sim --steps 8
+```
+
+---
+
 ## License & Commercial Use
 
 Copyright (c) 2026 **Raoul Baritzki** (`raoul.baritzki@gmail.com` / `b04.ro`). All rights reserved.
